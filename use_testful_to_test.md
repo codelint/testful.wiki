@@ -109,6 +109,7 @@
 >   --verbose, -v  verbose output  
  
 参考：
+* [使用testful进行restful api测试](http://inotseeyou.com/2014/10/23/%E4%BD%BF%E7%94%A8testful%E6%B5%8B%E8%AF%95http-api%E6%9C%8D%E5%8A%A1/)
 * [testful介绍：http://inotseeyou.com/?p=195](http://inotseeyou.com/?p=195)
 * [github地址：https://github.com/codelint/testful](https://github.com/codelint/testful)
 * [RESTful百度百科：http://baike.baidu.com/view/5798116.htm?fr=aladdin](http://baike.baidu.com/view/5798116.htm?fr=aladdin)
