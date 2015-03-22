@@ -1,1 +1,2 @@
-Welcome to the testful wiki!
+* How To
+* About
