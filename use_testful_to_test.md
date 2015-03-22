@@ -109,8 +109,7 @@
 >   --verbose, -v  verbose output  
  
 参考：
-
-[testful介绍：](http://inotseeyou.com/?p=195)
-github地址：https://github.com/codelint/testful
-RESTful百度百科：http://baike.baidu.com/view/5798116.htm?fr=aladdin
-AJAX百度百科：http://baike.baidu.com/subview/1641/5762264.htm?fr=aladdin
+* [testful介绍：http://inotseeyou.com/?p=195](http://inotseeyou.com/?p=195)
+* [github地址：https://github.com/codelint/testful](https://github.com/codelint/testful)
+* [RESTful百度百科：http://baike.baidu.com/view/5798116.htm?fr=aladdin](http://baike.baidu.com/view/5798116.htm?fr=aladdin)
+* [AJAX百度百科：http://baike.baidu.com/subview/1641/5762264.htm?fr=aladdin](http://baike.baidu.com/subview/1641/5762264.htm?fr=aladdin)
