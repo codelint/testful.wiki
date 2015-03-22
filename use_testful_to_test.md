@@ -91,29 +91,26 @@
 > testful -d $DIR -f $DIR/server.context.json
 
 5. testful帮助(testful –help)
-Usage:  
-   testful [options] case_files  
-   testful [options] -d ./cases/in/the/path -f ./server.context.js  
-
-Options:  
-  --suffix, -s   the cases file's suffix, it will work when '--basedir' specified                   [default: "case.js"]  
-  --colors, -m   colors mode (broswer or conosle)                                                   [default: "console"]  
-  --basedir, -d  the cases files parent's directory  
-  --custom, -c   remove all default after match & assert  
-  --config, -f   server configuration file(js/json), if give json ,then will test a server not start by the tester.  
-  --host, -h     host to testing, if exist config option, will overwrite the host field of the file(default:
-                 'localhost')  
-  --port, -p     port to testing, will overwrite option 'config' setting (default: 5555)  
-  --timeout, -t  set timeout to the request, will overwrite option 'config' setting (default: 500)  
-  --help, -H     print help info  
-  --verbose, -v  verbose output  
+> Usage:  
+>    testful [options] case_files  
+>    testful [options] -d ./cases/in/the/path -f ./server.context.js  
+>    
+> Options:  
+>   --suffix, -s   the cases file's suffix, it will work when '--basedir' specified                   [default: "case.js"]  
+>   --colors, -m   colors mode (broswer or conosle)                                                   [default: "console"]  
+>   --basedir, -d  the cases files parent's directory  
+>   --custom, -c   remove all default after match & assert  
+>   --config, -f   server configuration file(js/json), if give json ,then will test a server not start by the tester.  
+>   --host, -h     host to testing, if exist config option, will overwrite the host field of the file(default:
+>                  'localhost')  
+>   --port, -p     port to testing, will overwrite option 'config' setting (default: 5555)  
+>   --timeout, -t  set timeout to the request, will overwrite option 'config' setting (default: 500)  
+>   --help, -H     print help info  
+>   --verbose, -v  verbose output  
  
-
- 
-
 参考：
 
-testful介绍：http://inotseeyou.com/?p=195
+[testful介绍：](http://inotseeyou.com/?p=195)
 github地址：https://github.com/codelint/testful
 RESTful百度百科：http://baike.baidu.com/view/5798116.htm?fr=aladdin
 AJAX百度百科：http://baike.baidu.com/subview/1641/5762264.htm?fr=aladdin
