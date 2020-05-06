@@ -14,7 +14,6 @@
 > }
 
 3. 测试用例文件**($DIR/*.case.js)**
-`
 > vi $DIR/demo.case.js  
 >     
 > module.exports = {  
@@ -86,7 +85,7 @@
 >         }  
 >     }  
 > };  
-`
+
 4. 运行
 > \# 运行测试  
 > testful -d $DIR -f $DIR/server.context.json
